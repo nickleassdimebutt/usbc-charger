@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:s="https://github.com/nturley/netlistsvg" width="155" height="893">
+  <style>svg {
+    stroke:#000;
+    fill:none;
+  }
+  text {
+    fill:#000;
+    stroke:none;
+    font-size:10px;
+    font-weight: bold;
+    font-family: "Courier New", monospace;
+  }
+  .nodelabel {
+    text-anchor: middle;
+  }
+  .inputPortLabel {
+    text-anchor: end;
+  }
+  .splitjoinBody {
+    fill:#000;
+  }</style>
+  <g s:type="generic" transform="translate(113,198)" s:width="30" s:height="40" id="cell_U1">
+    <text x="15" y="-4" class="nodelabel cell_U1" s:attribute="ref">TP4056</text>
+    <rect width="30" height="160" s:generic="body" class="cell_U1"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0" id="port_U1~TEMP">
+      <text x="-3" y="-4" class="inputPortLabel cell_U1">TEMP</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0" id="port_U1~PROG">
+      <text x="-3" y="-4" class="inputPortLabel cell_U1">PROG</text>
+    </g>
+    <g transform="translate(0,50)" s:x="0" s:y="10" s:pid="in0" id="port_U1~GND">
+      <text x="-3" y="-4" class="inputPortLabel cell_U1">GND</text>
+    </g>
+    <g transform="translate(0,70)" s:x="0" s:y="10" s:pid="in0" id="port_U1~VCC">
+      <text x="-3" y="-4" class="inputPortLabel cell_U1">VCC</text>
+    </g>
+    <g transform="translate(0,90)" s:x="0" s:y="10" s:pid="in0" id="port_U1~BAT">
+      <text x="-3" y="-4" class="inputPortLabel cell_U1">BAT</text>
+    </g>
+    <g transform="translate(0,110)" s:x="0" s:y="10" s:pid="in0" id="port_U1~STDBY">
+      <text x="-3" y="-4" class="inputPortLabel cell_U1">STDBY</text>
+    </g>
+    <g transform="translate(0,130)" s:x="0" s:y="10" s:pid="in0" id="port_U1~CHRG">
+      <text x="-3" y="-4" class="inputPortLabel cell_U1">CHRG</text>
+    </g>
+    <g transform="translate(0,150)" s:x="0" s:y="10" s:pid="in0" id="port_U1~CE">
+      <text x="-3" y="-4" class="inputPortLabel cell_U1">CE</text>
+    </g>
+  </g>
+  <g s:type="generic" transform="translate(113,22)" s:width="30" s:height="40" id="cell_R10">
+    <text x="15" y="-4" class="nodelabel cell_R10" s:attribute="ref">2k4</text>
+    <rect width="30" height="40" s:generic="body" class="cell_R10"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0" id="port_R10~1">
+      <text x="-3" y="-4" class="inputPortLabel cell_R10">1</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0" id="port_R10~2">
+      <text x="-3" y="-4" class="inputPortLabel cell_R10">2</text>
+    </g>
+  </g>
+  <g s:type="generic" transform="translate(113,406)" s:width="30" s:height="40" id="cell_C10">
+    <text x="15" y="-4" class="nodelabel cell_C10" s:attribute="ref">10uF</text>
+    <rect width="30" height="40" s:generic="body" class="cell_C10"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0" id="port_C10~1">
+      <text x="-3" y="-4" class="inputPortLabel cell_C10">1</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0" id="port_C10~2">
+      <text x="-3" y="-4" class="inputPortLabel cell_C10">2</text>
+    </g>
+  </g>
+  <g s:type="generic" transform="translate(113,110)" s:width="30" s:height="40" id="cell_C11">
+    <text x="15" y="-4" class="nodelabel cell_C11" s:attribute="ref">10uF</text>
+    <rect width="30" height="40" s:generic="body" class="cell_C11"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0" id="port_C11~1">
+      <text x="-3" y="-4" class="inputPortLabel cell_C11">1</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0" id="port_C11~2">
+      <text x="-3" y="-4" class="inputPortLabel cell_C11">2</text>
+    </g>
+  </g>
+  <g s:type="generic" transform="translate(113,494)" s:width="30" s:height="40" id="cell_D10">
+    <text x="15" y="-4" class="nodelabel cell_D10" s:attribute="ref">RED</text>
+    <rect width="30" height="80" s:generic="body" class="cell_D10"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0" id="port_D10~1">
+      <text x="-3" y="-4" class="inputPortLabel cell_D10">1</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0" id="port_D10~2">
+      <text x="-3" y="-4" class="inputPortLabel cell_D10">2</text>
+    </g>
+    <g transform="translate(0,50)" s:x="0" s:y="10" s:pid="in0" id="port_D10~K">
+      <text x="-3" y="-4" class="inputPortLabel cell_D10">K</text>
+    </g>
+    <g transform="translate(0,70)" s:x="0" s:y="10" s:pid="in0" id="port_D10~A">
+      <text x="-3" y="-4" class="inputPortLabel cell_D10">A</text>
+    </g>
+  </g>
+  <g s:type="generic" transform="translate(113,622)" s:width="30" s:height="40" id="cell_R11">
+    <text x="15" y="-4" class="nodelabel cell_R11" s:attribute="ref">1k</text>
+    <rect width="30" height="40" s:generic="body" class="cell_R11"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0" id="port_R11~1">
+      <text x="-3" y="-4" class="inputPortLabel cell_R11">1</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0" id="port_R11~2">
+      <text x="-3" y="-4" class="inputPortLabel cell_R11">2</text>
+    </g>
+  </g>
+  <g s:type="generic" transform="translate(113,798)" s:width="30" s:height="40" id="cell_D11">
+    <text x="15" y="-4" class="nodelabel cell_D11" s:attribute="ref">BLUE</text>
+    <rect width="30" height="80" s:generic="body" class="cell_D11"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0" id="port_D11~1">
+      <text x="-3" y="-4" class="inputPortLabel cell_D11">1</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0" id="port_D11~2">
+      <text x="-3" y="-4" class="inputPortLabel cell_D11">2</text>
+    </g>
+    <g transform="translate(0,50)" s:x="0" s:y="10" s:pid="in0" id="port_D11~K">
+      <text x="-3" y="-4" class="inputPortLabel cell_D11">K</text>
+    </g>
+    <g transform="translate(0,70)" s:x="0" s:y="10" s:pid="in0" id="port_D11~A">
+      <text x="-3" y="-4" class="inputPortLabel cell_D11">A</text>
+    </g>
+  </g>
+  <g s:type="generic" transform="translate(113,710)" s:width="30" s:height="40" id="cell_R12">
+    <text x="15" y="-4" class="nodelabel cell_R12" s:attribute="ref">1k</text>
+    <rect width="30" height="40" s:generic="body" class="cell_R12"/>
+    <g transform="translate(0,10)" s:x="0" s:y="10" s:pid="in0" id="port_R12~1">
+      <text x="-3" y="-4" class="inputPortLabel cell_R12">1</text>
+    </g>
+    <g transform="translate(0,30)" s:x="0" s:y="10" s:pid="in0" id="port_R12~2">
+      <text x="-3" y="-4" class="inputPortLabel cell_R12">2</text>
+    </g>
+  </g>
+  <line x1="72" x2="113" y1="208.5" y2="208.5" class="net_2"/>
+  <line x1="72" x2="72" y1="208.5" y2="248.5" class="net_2"/>
+  <circle cx="72" cy="208.5" r="2" style="fill:#000" class="net_2"/>
+  <circle cx="72" cy="248.5" r="2" style="fill:#000" class="net_2"/>
+  <line x1="72" x2="113" y1="248.5" y2="248.5" class="net_2"/>
+  <line x1="72" x2="72" y1="208.5" y2="52.5" class="net_2"/>
+  <line x1="72" x2="113" y1="52.5" y2="52.5" class="net_2"/>
+  <line x1="72" x2="72" y1="208.5" y2="436.5" class="net_2"/>
+  <line x1="72" x2="113" y1="436.5" y2="436.5" class="net_2"/>
+  <line x1="72" x2="72" y1="208.5" y2="140.5" class="net_2"/>
+  <circle cx="72" cy="140.5" r="2" style="fill:#000" class="net_2"/>
+  <line x1="72" x2="113" y1="140.5" y2="140.5" class="net_2"/>
+  <line x1="32" x2="32" y1="32.5" y2="228.5" class="net_3"/>
+  <line x1="32" x2="113" y1="228.5" y2="228.5" class="net_3"/>
+  <line x1="32" x2="113" y1="32.5" y2="32.5" class="net_3"/>
+  <line x1="42" x2="42" y1="416.5" y2="268.5" class="net_4"/>
+  <circle cx="42" cy="416.5" r="2" style="fill:#000" class="net_4"/>
+  <line x1="42" x2="113" y1="268.5" y2="268.5" class="net_4"/>
+  <line x1="42" x2="42" y1="416.5" y2="348.5" class="net_4"/>
+  <circle cx="42" cy="348.5" r="2" style="fill:#000" class="net_4"/>
+  <line x1="42" x2="113" y1="348.5" y2="348.5" class="net_4"/>
+  <line x1="42" x2="113" y1="416.5" y2="416.5" class="net_4"/>
+  <line x1="42" x2="42" y1="416.5" y2="632.5" class="net_4"/>
+  <circle cx="42" cy="632.5" r="2" style="fill:#000" class="net_4"/>
+  <line x1="42" x2="113" y1="632.5" y2="632.5" class="net_4"/>
+  <line x1="42" x2="42" y1="416.5" y2="720.5" class="net_4"/>
+  <line x1="42" x2="113" y1="720.5" y2="720.5" class="net_4"/>
+  <line x1="22" x2="22" y1="120.5" y2="288.5" class="net_5"/>
+  <line x1="22" x2="113" y1="288.5" y2="288.5" class="net_5"/>
+  <line x1="22" x2="113" y1="120.5" y2="120.5" class="net_5"/>
+  <line x1="32" x2="32" y1="559.5" y2="308.5" class="net_6"/>
+  <line x1="32" x2="113" y1="308.5" y2="308.5" class="net_6"/>
+  <line x1="32" x2="32" y1="559.5" y2="808.5" class="net_6"/>
+  <circle cx="32" cy="808.5" r="2" style="fill:#000" class="net_6"/>
+  <line x1="32" x2="113" y1="808.5" y2="808.5" class="net_6"/>
+  <line x1="32" x2="32" y1="559.5" y2="848.5" class="net_6"/>
+  <line x1="32" x2="113" y1="848.5" y2="848.5" class="net_6"/>
+  <line x1="62" x2="113" y1="328.5" y2="328.5" class="net_7"/>
+  <line x1="62" x2="62" y1="328.5" y2="504.5" class="net_7"/>
+  <circle cx="62" cy="504.5" r="2" style="fill:#000" class="net_7"/>
+  <line x1="62" x2="113" y1="504.5" y2="504.5" class="net_7"/>
+  <line x1="62" x2="62" y1="328.5" y2="544.5" class="net_7"/>
+  <line x1="62" x2="113" y1="544.5" y2="544.5" class="net_7"/>
+  <line x1="52" x2="113" y1="524.5" y2="524.5" class="net_8"/>
+  <line x1="52" x2="52" y1="524.5" y2="564.5" class="net_8"/>
+  <circle cx="52" cy="564.5" r="2" style="fill:#000" class="net_8"/>
+  <line x1="52" x2="113" y1="564.5" y2="564.5" class="net_8"/>
+  <line x1="52" x2="52" y1="524.5" y2="652.5" class="net_8"/>
+  <line x1="52" x2="113" y1="652.5" y2="652.5" class="net_8"/>
+  <line x1="22" x2="22" y1="740.5" y2="828.5" class="net_9"/>
+  <circle cx="22" cy="828.5" r="2" style="fill:#000" class="net_9"/>
+  <line x1="22" x2="113" y1="828.5" y2="828.5" class="net_9"/>
+  <line x1="22" x2="22" y1="740.5" y2="868.5" class="net_9"/>
+  <line x1="22" x2="113" y1="868.5" y2="868.5" class="net_9"/>
+  <line x1="22" x2="113" y1="740.5" y2="740.5" class="net_9"/>
+</svg>
